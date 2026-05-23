@@ -53,11 +53,3 @@ resource "aws_security_group" "nlb_security_group" {
 
   tags = local.security_group_tags
 }
-
-provider "aws" {
-  region = var.aws_region
-}
-
-terraform {
-  backend "s3" {}
-}
