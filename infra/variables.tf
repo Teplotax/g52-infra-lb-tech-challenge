@@ -19,10 +19,6 @@ variable "vpc_id" {
   default = ""
 }
 
-variable "cidr_blocks" {
-  type = list(string)
-}
-
 variable "destroy" {
   type    = bool
   default = false
