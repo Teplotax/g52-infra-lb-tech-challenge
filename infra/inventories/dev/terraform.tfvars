@@ -1,5 +1,5 @@
 environment        = "dev"
 load_balancer_name = "tech-challenge-lb"
-subnets            = ["subnet-04fa9a82683edf217", "subnet-082466561232b1028"]
-vpc_id             = "vpc-05f6d4d40bf2a3f50"
+subnets            = ["subnet-0ce22c7ae42161e3b", "subnet-0e7519432685ea166"]
+vpc_id             = "vpc-070d1017834697b0d"
 destroy            = true
